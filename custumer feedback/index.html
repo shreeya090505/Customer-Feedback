@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custumer feedback</title>
+    <link href="./style.css" rel="stylesheet">
+</head>
+<body>
+   <!-- Login Form  -->
+
+    <div class="container" id="loginPage">
+        <div class="card">
+            <h1>Login</h1>
+
+            <input type="text" id="loginUsername" placeholder="Username">
+            <input type="password" id="loginPassword" placeholder="Password">
+
+            <button onclick="login()">Log In</button>
+
+            <p>
+                Don't have an account? 
+                <span onclick="showRegister()">Sign Up</span>
+            </p>
+        </div>
+    </div>
+
+
+    <!-- Register Form  -->
+     <div class="container hidden" id="registerPage">
+        <div class="card">
+            <h1>Register</h1>
+
+            <input type="text" id="registerUsername" placeholder="Username">
+            <input type="email" id="registerEmail" placeholder="Email">
+            <input type="password" id="registerPassword" placeholder="Password">
+            <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+            <button onclick="register()">Sign Up</button>
+
+            <p>
+                Already have an account?
+                <span onclick="showLogin()">Log In</span>
+            </p>
+        </div>
+     </div>
+
+     <!-- Feedback Page -->
+      <div class="container hidden" id="feedbackPage">
+        <div class="feedback-card">
+            <h1>Feedback</h1>
+
+            <div class="btn-group">
+                <button>Add Feedback</button>
+                <button>Edit Feedback</button>
+            </div>
+
+            <label>Your Feedback:</label>
+
+            <textarea id="feedbackText" placeholder="Write your feedback here...."></textarea>
+
+            <button onclick="submitFeedback()">Submit</button>
+        </div>
+      </div>
+
+      <!-- Admin Dashboard -->
+       <div class="container hidden" id="adminPage">
+        <div class="admin-card">
+            <h1>Admin Feedback Dashboard</h1>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Feedback</th>
+                        <th>Data</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="feedbackTable">
+                </tbody>
+            </table>
+
+            <button class="login-btn" onclick="logout()">Log Out</button>
+
+        </div>
+       </div>
+
+       <script src="script.js"></script>
+</body>
+</html>
